@@ -8,9 +8,9 @@ MESL 主要采用 Anytls 协议，并结合 BGP、IPLC / IEPL 等中继线路方
 
 > 本文仅用于整理 MESL 机场相关信息，包括官网入口、套餐价格、客户端配置方式、节点选择建议与常见问题说明。具体套餐、价格、节点、可用性与服务规则，请以 MESL 服务页面实际显示为准。
 > 
-> 文档版本：v1.0
+> 文档版本：v1.1
 >
-> 更新时间：2026-06-09
+> 更新时间：2026-08-05
 
 > [!WARNING]
 > 本仓库内容为原创整理，禁止整段复制、镜像式搬运、长期针对性跟抄行为。  
@@ -24,11 +24,11 @@ MESL 主要采用 Anytls 协议，并结合 BGP、IPLC / IEPL 等中继线路方
 
 MESL 机场官网入口：
 
-> 官网地址：[https://in.mesl.cloud](https://finalto.xyz/Z5p7zA)
+> 官网地址：[https://panel.meslcloud.com/](https://finalto.xyz/Z5p7zA)
 
 备用入口：
 
-> 备用地址：[https://dc.meslcloud.org/](https://finalto.xyz/gK8dmA)
+> 备用地址：[https://portal.meslcloud.net/](https://finalto.xyz/gK8dmA)
 
 
 建议用户访问前确认链接是否为最新可用地址。如遇到无法打开、跳转异常或页面加载失败，可以稍后重试，或尝试更换网络环境后访问。
@@ -344,5 +344,5 @@ Android 用户建议使用较新版本客户端，避免因核心版本过旧导
 如发现相关情况，维护者将保留证据并按平台规则处理。
 
 - **Maintained by:** `jichangbaike`  
-- **Last Updated:** `2026-06-09`  
-- **Version:** `v1.0`
+- **Last Updated:** `2026-08-05`  
+- **Version:** `v1.1`
