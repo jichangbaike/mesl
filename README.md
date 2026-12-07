@@ -8,9 +8,7 @@ MESL 主要采用 Anytls 协议，并结合 BGP、IPLC / IEPL 等中继线路方
 
 > 本文仅用于整理 MESL 机场相关信息，包括官网入口、套餐价格、客户端配置方式、节点选择建议与常见问题说明。具体套餐、价格、节点、可用性与服务规则，请以 MESL 服务页面实际显示为准。
 > 
-> 文档版本：v1.1
->
-> 更新时间：2026-08-05
+> 更新时间：2026-12-07
 
 > [!WARNING]
 > 本仓库内容为原创整理，禁止整段复制、镜像式搬运、长期针对性跟抄行为。  
@@ -24,11 +22,11 @@ MESL 主要采用 Anytls 协议，并结合 BGP、IPLC / IEPL 等中继线路方
 
 MESL 机场官网入口：
 
-> 官网地址：[https://panel.meslcloud.com/](https://finalto.xyz/Z5p7zA)
+> 官网地址：[https://dash.makemesl.com/](https://finalto.xyz/Z5p7zA)
 
 备用入口：
 
-> 备用地址：[https://portal.meslcloud.net/](https://finalto.xyz/gK8dmA)
+> 备用地址：[https://instance.meslcloud.net](https://finalto.xyz/gK8dmA)
 
 
 建议用户访问前确认链接是否为最新可用地址。如遇到无法打开、跳转异常或页面加载失败，可以稍后重试，或尝试更换网络环境后访问。
@@ -65,7 +63,7 @@ MESL 提供多个国家和地区节点，覆盖香港、日本、新加坡、美
 
 ## 四、MESL 机场套餐价格参考
 
-以下套餐信息根据当前公开页面整理，仅供参考。机场套餐价格、流量、设备数量和服务规则可能会调整，购买前请以官网实际显示为准。
+套餐价格、流量、设备数量和服务规则可能会调整，购买前请以官网实际显示为准。
 
 ### 1. Premium 个人套餐
 
@@ -137,21 +135,26 @@ MESL 使用流程大致如下：
 
 由于 MESL 使用 Anytls 协议，建议优先选择支持相关协议的新版本客户端。
 
+优先推荐使用 MESL 自研的客户端，覆盖Windows、macOS、iOS、Android、OpenWrt、Linux平台。
+
 ### Windows 客户端
 
 推荐：
 
 * Clash Verge Rev
-* v2rayN
-* sing-box Windows 客户端
+* FlClash
+* NekoRay
+* sing-box
+* Hiddify
 
 使用建议：
 
 1. 打开客户端
-2. 找到订阅 / Profiles / 配置管理
-3. 粘贴 MESL 后台提供的订阅链接
-4. 更新订阅
-5. 选择节点并开启系统代理
+2. 找到订阅管理
+3. 开启订阅链接
+4. 粘贴 MESL 后台提供的订阅链接
+5. 更新订阅
+6. 选择节点并开启系统代理
 
 如果导入失败，建议先升级客户端版本。
 
@@ -162,9 +165,15 @@ MESL 使用流程大致如下：
 推荐：
 
 * Clash Verge Rev
-* sing-box
-* Stash
+* FlClash
+* Shadowrocket
 * Quantumult X
+* Surge
+* Stash
+* Loon
+* sing-box
+* Hiddify
+
 
 macOS 用户建议优先使用 Clash Verge Rev 或 sing-box。导入订阅后，可以根据需要选择规则模式、全局模式或直连模式。
 
@@ -174,9 +183,13 @@ macOS 用户建议优先使用 Clash Verge Rev 或 sing-box。导入订阅后，
 
 推荐：
 
+* MESL iOS 自研客户端
 * Shadowrocket
 * Stash
 * Quantumult X
+* Surge
+* Stash
+* Loon
 
 iOS 用户可以在客户端中添加订阅链接，然后更新节点列表。不同客户端对协议支持程度不同，如遇到节点无法使用，可以更换客户端或咨询服务方确认配置方式。
 
@@ -186,10 +199,13 @@ iOS 用户可以在客户端中添加订阅链接，然后更新节点列表。�
 
 推荐：
 
-* v2rayNG
-* Surfboard
+* FlClash
 * Clash Meta
+* Surfboard
+* NekoBox
+* v2rayNG
 * sing-box
+* Hiddify
 
 Android 用户建议使用较新版本客户端，避免因核心版本过旧导致 Anytls 节点无法正常连接。
 
@@ -212,7 +228,7 @@ Android 用户建议使用较新版本客户端，避免因核心版本过旧导
 
 ### 2. AI 工具访问
 
-使用 ChatGPT、Claude 等 AI 工具时，建议优先测试：
+使用 ChatGPT、Claude、Gemini等 AI 工具时，建议优先测试：
 
 * 美国节点
 * 日本节点
@@ -282,6 +298,7 @@ Android 用户建议使用较新版本客户端，避免因核心版本过旧导
 
 常见原因包括：
 
+* 是否开启订阅
 * 订阅链接复制不完整
 * 客户端版本过旧
 * 客户端不支持 Anytls
@@ -344,5 +361,5 @@ Android 用户建议使用较新版本客户端，避免因核心版本过旧导
 如发现相关情况，维护者将保留证据并按平台规则处理。
 
 - **Maintained by:** `jichangbaike`  
-- **Last Updated:** `2026-08-05`  
-- **Version:** `v1.1`
+- **Last Updated:** `2026-12-07`  
+- **Version:** `v1.2`
